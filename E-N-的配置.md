@@ -35,17 +35,17 @@
   4. 添加四行路径：
 
 
-    ...\\E-N TabConverter\\OpenCV\\opencv\\build\\include
-    ...\\E-N TabConverter\\OpenCV\\opencv\\build\\include\\opencv
-    ...\\E-N TabConverter\\OpenCV\\opencv\\build\\include\\opencv2
-    ...\\E-N TabConverter\\tinyxml2
+    ...\E-N TabConverter\OpenCV\opencv\build\include
+    ...\E-N TabConverter\OpenCV\opencv\build\include\opencv
+    ...\E-N TabConverter\OpenCV\opencv\build\include\opencv2
+    ...\E-N TabConverter\tinyxml2
 
     都是下载源码中的对应目录.
 
   5. 点击`确定`关掉对话框，用`3.`中同样的办法打开`库目录`对话框，添加新行
 
 
-    ...\\E-N TabConverter\\OpenCV\\opencv\\build\\x64\\vc15\\lib
+    ...\E-N TabConverter\OpenCV\opencv\build\x64\vc15\lib
 
   6. 点击`确定`关闭属性页
 
@@ -78,7 +78,7 @@
   项目包含机器学习模型，运行时必须指定附带的模型数据路径.
 
   1. 打开项目，打开源文件`eagle.cpp`
-  2. 检查宏定义，找到`defaultCSV`，修改为当前位置`...\E-N TabConverter\tData.csv`
+  2. 检查宏定义，找到`defaultCSV`，修改为当前位置`...\E-N TabConverter\tData.csv`,注意转义符.
 
 ---
 尝试调试程序：本地调试器用`X64`平台，Debug或Release任选，若能弹出程序窗体即配置成功。
