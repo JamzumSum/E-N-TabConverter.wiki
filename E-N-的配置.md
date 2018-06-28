@@ -40,11 +40,12 @@
     ...\\E-N TabConverter\\OpenCV\\opencv\\build\\include\\opencv2
     ...\\E-N TabConverter\\tinyxml2
 
-     都是下载源码中的对应目录.
+    都是下载源码中的对应目录.
 
   5. 点击`确定`关掉对话框，用`3.`中同样的办法打开`库目录`对话框，添加新行
 
-        ...\\E-N TabConverter\\OpenCV\\opencv\\build\\x64\\vc15\\lib
+
+    ...\\E-N TabConverter\\OpenCV\\opencv\\build\\x64\\vc15\\lib
 
   6. 点击`确定`关闭属性页
 
