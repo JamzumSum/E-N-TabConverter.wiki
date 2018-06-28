@@ -34,12 +34,13 @@
   3. 点击`包含目录`，点击右侧出现的下拉箭头，选择`<编辑...>`
   4. 添加四行路径：
 
-        ...\\E-N TabConverter\\OpenCV\\opencv\\build\\include
-        ...\\E-N TabConverter\\OpenCV\\opencv\\build\\include\\opencv
-        ...\\E-N TabConverter\\OpenCV\\opencv\\build\\include\\opencv2
-        ...\\E-N TabConverter\\tinyxml2
 
-       都是下载源码中的对应目录.
+    ...\\E-N TabConverter\\OpenCV\\opencv\\build\\include
+    ...\\E-N TabConverter\\OpenCV\\opencv\\build\\include\\opencv
+    ...\\E-N TabConverter\\OpenCV\\opencv\\build\\include\\opencv2
+    ...\\E-N TabConverter\\tinyxml2
+
+     都是下载源码中的对应目录.
 
   5. 点击`确定`关掉对话框，用`3.`中同样的办法打开`库目录`对话框，添加新行
 
