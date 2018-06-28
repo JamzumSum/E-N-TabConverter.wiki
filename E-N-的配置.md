@@ -8,15 +8,15 @@
 ## 目录
 
 * OpenCV的配置
-  * [环境变量的设置](11)
-  * [引用目录](12)
-  * [库目录](12)
-  * [附加依赖项](13)
+  * [环境变量的设置](#配置环境变量)
+  * [引用目录](#在项目中添加引用目录和库目录)
+  * [库目录](#在项目中添加引用目录和库目录)
+  * [附加依赖项](#添加附加依赖项)
 * tinyxml2的配置
-  * [引用目录](12)
-* [杂项](30)
-  * [CRT_SECURE_NO_WARNINGS](31)
-  * [defaultCSV](32)
+  * [引用目录](#在项目中添加引用目录和库目录)
+* [杂项](#杂项配置)
+  * [CRT_SECURE_NO_WARNINGS](#去除编译警告)
+  * [defaultCSV](#指定数据文件)
 
 ### 步骤
 
@@ -80,11 +80,3 @@
 
 ---
 尝试调试程序：本地调试器用`X64`平台，Debug或Release任选，若能弹出程序窗体即配置成功。
-
-
-[11]:https://github.com/YuanWangZhe/E-N-TabConverter/wiki/E-N-%E7%9A%84%E9%85%8D%E7%BD%AE#%E9%85%8D%E7%BD%AE%E7%8E%AF%E5%A2%83%E5%8F%98%E9%87%8F
-[12]:https://github.com/YuanWangZhe/E-N-TabConverter/wiki/E-N-%E7%9A%84%E9%85%8D%E7%BD%AE#%E5%9C%A8%E9%A1%B9%E7%9B%AE%E4%B8%AD%E6%B7%BB%E5%8A%A0%E5%BC%95%E7%94%A8%E7%9B%AE%E5%BD%95%E5%92%8C%E5%BA%93%E7%9B%AE%E5%BD%95
-[13]:https://github.com/YuanWangZhe/E-N-TabConverter/wiki/E-N-%E7%9A%84%E9%85%8D%E7%BD%AE#%E6%B7%BB%E5%8A%A0%E9%99%84%E5%8A%A0%E4%BE%9D%E8%B5%96%E9%A1%B9
-[30]:https://github.com/YuanWangZhe/E-N-TabConverter/wiki/E-N-%E7%9A%84%E9%85%8D%E7%BD%AE#%E6%9D%82%E9%A1%B9%E9%85%8D%E7%BD%AE
-[31]:https://github.com/YuanWangZhe/E-N-TabConverter/wiki/E-N-%E7%9A%84%E9%85%8D%E7%BD%AE#%E5%8E%BB%E9%99%A4%E7%BC%96%E8%AF%91%E8%AD%A6%E5%91%8A
-[32]:https://github.com/YuanWangZhe/E-N-TabConverter/wiki/E-N-%E7%9A%84%E9%85%8D%E7%BD%AE#%E6%8C%87%E5%AE%9A%E6%95%B0%E6%8D%AE%E6%96%87%E4%BB%B6
