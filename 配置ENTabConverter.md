@@ -79,7 +79,7 @@
 
   项目包含机器学习模型，运行时必须指定附带的模型数据路径.
 
-  1. 打开项目，打开源文件`eagle.cpp`
+  1. 打开项目，打开头文件`myheader.h`
   2. 检查宏定义，找到`defaultCSV`，修改为当前位置`...\E-N TabConverter\tData.csv`,注意转义符.
 
 ---
