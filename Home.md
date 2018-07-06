@@ -6,6 +6,7 @@
 
 #### wiki会指引你:
   * [配置工程](https://github.com/YuanWangZhe/E-N-TabConverter/wiki/配置ENTabConverter)
+  * [解释原理](https://github.com/YuanWangZhe/E-N-TabConverter/wiki/原理)
   * [调试异常](https://github.com/YuanWangZhe/E-N-TabConverter/wiki/错误)
 
 #### 想调试或是使用 **茵**:
